@@ -1,0 +1,16 @@
+# OS / temp
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
+~$*
+*.bak
+
+# Power BI temp/cache (opcional: descomenta si no quieres subir pbix pesado)
+# *.pbix
+*.pbit
+
+# Datos/credenciales reales (NO subir)
+.env
+*.secret
+credentials*

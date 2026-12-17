@@ -1,0 +1,21 @@
+﻿IDInspeccion,Fecha,ProveedorID,TipoTrozoID,Estado,VolumenInspeccionadoM3,VolumenRechazadoM3,Observacion,EvidenciaFoto
+INS0001,2026-01-03,PRV01,TT01,Aprobado,60,1.5,OK,
+INS0002,2026-01-05,PRV02,TT02,Parcial,50,4,Nudos leves,foto_ins0002.jpg
+INS0003,2026-01-07,PRV03,TT03,Aprobado,40,0.5,OK,
+INS0004,2026-01-08,PRV04,TT04,Aprobado,45,1,OK,
+INS0005,2026-01-10,PRV01,TT01,Aprobado,55,1,OK,
+INS0006,2026-01-14,PRV02,TT02,Parcial,60,9,Partidas/hongos superficiales,foto_ins0006.jpg
+INS0007,2026-01-15,PRV03,TT03,Aprobado,35,0.8,OK,
+INS0008,2026-01-17,PRV04,TT04,Aprobado,50,1.2,OK,
+INS0009,2026-01-20,PRV01,TT01,Aprobado,80,2,OK,
+INS0010,2026-01-21,PRV02,TT02,Rechazado,55,11,Exceso de humedad y hongos,foto_ins0010.jpg
+INS0011,2026-01-24,PRV03,TT03,Aprobado,38,0.5,OK,
+INS0012,2026-01-28,PRV04,TT04,Aprobado,48,1.5,OK,
+INS0013,2026-01-30,PRV01,TT01,Aprobado,52,1,OK,
+INS0014,2026-02-03,PRV02,TT02,Rechazado,45,9.5,Grietas y hongos; coordinar retiro,foto_ins0014.jpg
+INS0015,2026-02-05,PRV03,TT03,Aprobado,33,0.7,OK,
+INS0016,2026-02-07,PRV04,TT04,Parcial,40,3.2,Daño mecánico leve,foto_ins0016.jpg
+INS0017,2026-02-11,PRV01,TT01,Aprobado,58,1.2,OK,
+INS0018,2026-02-13,PRV02,TT02,Parcial,50,6,"Mejora parcial, sigue sobre promedio",foto_ins0018.jpg
+INS0019,2026-02-18,PRV03,TT03,Aprobado,42,0.6,OK,
+INS0020,2026-02-20,PRV04,TT04,Aprobado,46,1.1,OK,

@@ -1,0 +1,8 @@
+﻿Campo,Valor
+Proyecto,Dashboard Control Operacional de Trozos (simulacion educativa)
+Aviso,DATOS FICTICIOS. No representa informacion real ni sistemas reales de CMPC.
+Generado,2026-12-17
+Periodo,"2026-01-02 a 2026-02-20 (8 cortes semanales, viernes)"
+Umbral alerta,ABS(Desvio %) > 2% O ABS(Desvio m3) > 30 m3
+Granularidad inventario,Snapshot por FechaCorte x Calle x TipoTrozo (no sumar entre fechas)
+Moneda/Unidad,m3

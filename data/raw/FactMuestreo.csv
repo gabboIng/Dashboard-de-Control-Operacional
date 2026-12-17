@@ -1,0 +1,17 @@
+﻿IDMuestreo,Fecha,TipoMuestreo,CalleID,TipoTrozoID,Resultado,Observacion
+MUE0001,2026-01-02,Semanal,C01,TT01,OK,Sin novedad
+MUE0002,2026-01-02,Semanal,C02,TT02,Observado,Humedad leve en extremos
+MUE0003,2026-01-09,Semanal,C03,TT03,OK,Sin novedad
+MUE0004,2026-01-09,Semanal,C04,TT04,OK,Sin novedad
+MUE0005,2026-01-16,Semanal,C01,TT01,OK,Sin novedad
+MUE0006,2026-01-16,Semanal,C02,TT02,Observado,Presencia de hongos superficiales
+MUE0007,2026-01-23,Semanal,C05,TT01,Observado,Diferencia visual de volumen en calle 1; verificar conteo
+MUE0008,2026-01-23,Semanal,C02,TT02,Observado,Material con rechazo en aumento
+MUE0009,2026-01-30,Mensual,C01,TT01,OK,Muestreo mensual consolidado OK
+MUE0010,2026-01-30,Semanal,C03,TT03,OK,Sin novedad
+MUE0011,2026-02-06,Semanal,C04,TT04,OK,Sin novedad
+MUE0012,2026-02-06,Semanal,C02,TT02,Observado,Sigue rechazo sobre promedio proveedor PRV02
+MUE0013,2026-02-13,Semanal,C01,TT01,OK,Sin novedad
+MUE0014,2026-02-13,Semanal,C05,TT01,OK,Sin novedad
+MUE0015,2026-02-20,Semanal,C02,TT02,OK,Mejora respecto semanas previas
+MUE0016,2026-02-20,Mensual,C03,TT03,OK,Muestreo mensual consolidado OK

@@ -1,0 +1,6 @@
+﻿CalleID,NombreCalle,Sector,CapacidadM3,TipoTrozoAsignado,OcupacionObjetivoM3
+C01,Calle 1,Norte,600,TT01,480
+C02,Calle 2,Norte,600,TT02,480
+C03,Calle 3,Centro,500,TT03,400
+C04,Calle 4,Sur,500,TT04,400
+C05,Calle 5,Sur,700,TT01,560

@@ -1,0 +1,6 @@
+﻿Caso,Descripcion,Donde,ResultadoEsperado
+A,Descuadre 3 vias sobre umbral (SAP/Sistema/Cancha),"FactInventario: 2026-01-23, C01, TT01 (SAP=1250, Sistema=1240, Cancha=1215). FactCierreSemanal: CIE0001, CIE0002",Dif SAP-Cancha = -35 m3 (-2.8%) => ALERTA (supera 2% y 30 m3). Requiere investigacion y cierre.
+B,Aumento de consumo (bonus),"FactConsumos: 2026-02-13, TT01 y TT03, Proceso Descortezado (+35% aprox vs semanas previas)",Tendencia muestra salto en descortezado para trozos con corteza; cruzar con produccion/rendimiento antes de concluir anomalia.
+C,Proveedor con rechazo alto + retiro,"FactCalidad: PRV02 (INS0006,0010,0014,0018) % rechazo alto (15-21%). FactMovimientos: MOV0005 (cerrado), MOV0008 (coordinado), MOV0014 (pendiente). FactMuestreo: MUE0006,0008,0012",PRV02 destaca en % rechazo; evidencias/fotos presentes; retiros con estados y fechas trazables.
+D,"Dato dudoso (NO borrar, marcar)","FactRecepciones: REC0019 (2026-01-29, PRV01, TT01, C01) DocumentoSAP vacio; FlagCalidad=DATO_DUDOSO",El registro permanece; se marca para validacion. Muestra control de calidad de datos.
+A2,Alerta por % con m3 bajo (regla combinada),"FactInventario: 2026-02-06, C04, TT04 (SAP=260, Sistema=256, Cancha=252)",Dif SAP-Cancha = -8 m3 (-3.08%) => ALERTA por porcentaje aunque m3 < 30.
