@@ -1,4 +1,4 @@
-# Dashboard de Control Operacional de Trozos
+# Dashboard de Control Operacional 
 
 Proyecto de portafolio (simulación educativa) para practicar **Excel avanzado, Power Query, modelado en Power BI y DAX** aplicado a control de existencias y reportabilidad operacional en una planta de aserradero.
 
